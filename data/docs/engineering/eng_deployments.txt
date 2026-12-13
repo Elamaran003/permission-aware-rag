@@ -1,0 +1,9 @@
+# Deployment Guide
+
+## Schedule
+
+Production deployments are frozen on Fridays after 2 pm.
+
+## Rollback
+
+A failed release is rolled back using the previous container image.

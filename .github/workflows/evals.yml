@@ -1,0 +1,15 @@
+name: evals
+on: [pull_request]
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    env:
+      EMBEDDER: hf
+      LLM_PROVIDER: extractive   # deterministic and needs no API key
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements-hf.txt
+      - run: pytest -q tests
+      - run: python evals/run_evals.py

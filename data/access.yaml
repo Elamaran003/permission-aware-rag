@@ -1,0 +1,130 @@
+hr_travel_policy:
+  department: hr
+  sensitivity: internal
+  allowed_roles: &id001 [intern, employee, engineer, hr_manager, finance_manager,
+    legal_counsel, executive]
+hr_leave_policy:
+  department: hr
+  sensitivity: internal
+  allowed_roles: *id001
+hr_remote_work:
+  department: hr
+  sensitivity: internal
+  allowed_roles: *id001
+hr_code_of_conduct:
+  department: hr
+  sensitivity: public
+  allowed_roles: *id001
+hr_onboarding:
+  department: hr
+  sensitivity: public
+  allowed_roles: *id001
+hr_learning_budget:
+  department: hr
+  sensitivity: internal
+  allowed_roles: &id004 [employee, engineer, hr_manager, finance_manager, legal_counsel,
+    executive]
+hr_salary_bands:
+  department: hr
+  sensitivity: restricted
+  allowed_roles: &id002 [hr_manager, executive]
+hr_disciplinary:
+  department: hr
+  sensitivity: confidential
+  allowed_roles: *id002
+fin_q3_report:
+  department: finance
+  sensitivity: restricted
+  allowed_roles: &id003 [finance_manager, executive]
+fin_q2_report:
+  department: finance
+  sensitivity: restricted
+  allowed_roles: *id003
+fin_budget_fy27:
+  department: finance
+  sensitivity: restricted
+  allowed_roles: *id003
+fin_board_forecast:
+  department: finance
+  sensitivity: restricted
+  allowed_roles: &id006 [executive]
+fin_procurement:
+  department: finance
+  sensitivity: internal
+  allowed_roles: *id004
+fin_invoicing:
+  department: finance
+  sensitivity: internal
+  allowed_roles: *id004
+fin_corporate_card:
+  department: finance
+  sensitivity: internal
+  allowed_roles: *id004
+fin_audit_findings:
+  department: finance
+  sensitivity: restricted
+  allowed_roles: *id003
+eng_oncall:
+  department: engineering
+  sensitivity: internal
+  allowed_roles: &id005 [engineer, executive]
+eng_incidents:
+  department: engineering
+  sensitivity: internal
+  allowed_roles: *id005
+eng_code_review:
+  department: engineering
+  sensitivity: internal
+  allowed_roles: *id005
+eng_deployments:
+  department: engineering
+  sensitivity: internal
+  allowed_roles: *id005
+eng_security:
+  department: engineering
+  sensitivity: internal
+  allowed_roles: *id001
+eng_architecture:
+  department: engineering
+  sensitivity: confidential
+  allowed_roles: *id005
+eng_api_guidelines:
+  department: engineering
+  sensitivity: internal
+  allowed_roles: *id005
+legal_data_retention:
+  department: legal
+  sensitivity: internal
+  allowed_roles: *id004
+legal_privacy:
+  department: legal
+  sensitivity: public
+  allowed_roles: *id001
+legal_contracts:
+  department: legal
+  sensitivity: confidential
+  allowed_roles: [legal_counsel, executive, finance_manager]
+legal_litigation:
+  department: legal
+  sensitivity: restricted
+  allowed_roles: [legal_counsel, executive]
+legal_nda:
+  department: legal
+  sensitivity: internal
+  allowed_roles: *id004
+legal_ip:
+  department: legal
+  sensitivity: internal
+  allowed_roles: *id004
+sales_discounts:
+  department: sales
+  sensitivity: confidential
+  allowed_roles: [employee, finance_manager, executive]
+sales_support_tiers:
+  department: sales
+  sensitivity: public
+  allowed_roles: *id001
+exec_acquisition:
+  department: executive
+  sensitivity: restricted
+  allowed_roles: *id006

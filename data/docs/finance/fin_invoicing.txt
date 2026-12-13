@@ -1,0 +1,5 @@
+# Invoice and Payment Guide
+
+## Payment Terms
+
+Vendor invoices are paid on net 45 day terms. Invoices must quote a purchase order number.
